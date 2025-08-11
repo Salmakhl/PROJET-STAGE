@@ -1,0 +1,67 @@
+/* Style du menu principal */
+#menu_drop {
+    width: 30%;
+    background-color: #1E3A5F;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+/* Style du bouton dropdown */
+.dropbtn {
+    background-color: #1E3A5F;
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+.dropbtn:hover {
+    background-color: white;
+    color: black;
+    border: 1px solid #1E3A5F;
+}
+
+/* Contenu du dropdown (caché par défaut) */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 200px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+    border-radius: 8px;
+    overflow: hidden;
+    z-index: 1;
+}
+
+/* Liens à l'intérieur du dropdown */
+.dropdown-content a {
+    color: #1E3A5F;
+    padding: 10px 16px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+.dropdown-content a:hover {
+    background-color: #1E3A5F;
+    color: white;
+}
+
+/* Afficher le dropdown au survol */
+.dropdown:hover .dropdown-content {
+    display: block;
+}

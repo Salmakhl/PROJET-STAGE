@@ -1,0 +1,114 @@
+button:disabled {
+    background-color: #ccc;
+    color: #666;
+    cursor: not-allowed;
+}
+button:disabled:hover {
+    background-color: #ccc;
+    color: #666;
+    cursor: not-allowed;
+}
+#menu {
+    width: 100%;
+    background-color: #1E3A5F;
+    color: white;
+    text-align: center !important;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    top: 0;
+    left: 0;
+    z-index: 1000; /* Ensures it stays on top */
+    padding: 10px 0;
+    
+}
+#menu  {
+    display:flex;
+    flex-direction:row;
+    justify-content: center; 
+    flex-wrap: wrap;
+    /* width: 90%;  */
+    margin: 0 auto;
+    gap:0px;
+}
+.but {
+    background-color: #1E3A5F;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    padding: 5px 22px;
+    text-align: center;
+    margin: 2px 0px;
+    cursor: pointer;
+    transition-duration: 0.4s;
+    flex-direction:column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px; 
+}
+.but:hover {
+    background-color: white;
+    color: black;
+    border: 1px solid #1E3A5F;
+}
+.del_but{
+    background-color: rgb(161, 62, 90);
+    border: none;
+    border-radius: 20px;
+    color: white;
+    padding: 5px 22px;
+    text-align: center;
+    margin: 2px 0px;
+    cursor: pointer;
+    transition-duration: 0.4s;
+    flex-direction:column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px; 
+}
+.p {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 10px;
+    gap:10px;
+}
+#i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    border: 2px solid white;
+    width: 46px;
+    height: 46px;
+    background-color: #1E3A5F;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    margin: 0 10px;
+}
+button p {
+    font-size:9px;
+}
+#divp {
+    width: 100% !important;
+}
+#pp{
+    width: 100%;
+}
+input[type="text"] {
+    text-transform: uppercase;
+}
+form input{
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box; /* Ensures padding doesn't affect the width */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    background-color: #f9f9f9; /* Light background color */
+    color: #333; /* Dark text color for contrast */
+}
